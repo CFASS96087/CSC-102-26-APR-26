@@ -1,0 +1,45 @@
+#mood
+{
+    /* This formats the main image below the header at the top of the page */
+    display:block;
+    margin: 0 auto;
+    width: 250px;
+    height: 150px;
+    border-width: 5px;
+    border-radius: 5px;
+    border-style: groove;
+    border-color: black;
+}
+body
+{
+    /* This formats the page background color */
+    background-color:turquoise;
+    color:black;
+    text-align:center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h1
+{
+    /* This command formats the header at the top of the page for the mood program */
+    color:black;
+    text-align:center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+p
+{
+    /* This command formats the instructions below the image at the top of the page for the mood program */
+    color:black;
+    text-align:center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+button
+{
+    /* This command format the button on the page that the user presses to find the moode */
+    display:block;
+    margin: 0 auto;
+    border-width: 5px;
+    border-radius: 5px;
+    border-style: groove;
+    border-color:black;
+    background-color:silver;
+}

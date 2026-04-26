@@ -1,0 +1,30 @@
+<!-- Cory Fass -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Below code links the CSS to the HTML  -->
+    <link rel = "stylesheet" href = "mood2.css"/>
+    <!-- script src links the javascript functions to the html -->
+    <script src = "Mood2.js"></script>
+    <title>mood2</title>
+</head>
+<body>
+  <!-- H1 is the header of the page -->
+  <h1> How are you feeling today? </h1>
+  <!-- img is the image below the header  -->
+  <img id = "mood" src = "monsterboth.jpg">
+  <!-- p is the paragraph giving instructions to the reader on what to do -->
+  <p> Type "happy" or "sad" and click the button if you dare! </p>
+  <!-- this line is the box where the user puts in the text that will be used in the javascript -->
+  <input id = "userInput" type="text">
+  <br>
+  <br>
+  <!-- once the button is clicked the javascript functions are activated -->
+  <button onclick = "getMood()"> Go! </button>
+  <br>
+  <!-- this is the result of the functions on the javascript after the button is clicked -->
+  <div id = "result"></div>
+</body>
+</html>
